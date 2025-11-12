@@ -11,7 +11,7 @@ export function CTA() {
           Ready for a custom tooling program built around your crew?
         </h2>
         <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-          Partner with ForgeRight to co-engineer the next generation of high-impact construction tools. Our production
+          Partner with Gt Construction and Transportation to co-engineer the next generation of high-impact construction tools. Our production
           cells, analytics platform, and field teams are ready to deploy.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">

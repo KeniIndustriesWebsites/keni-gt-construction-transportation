@@ -8,13 +8,13 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="inline-flex items-center gap-2">
               <span className="rounded-full border border-background/30 bg-background/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.3em]">
-                ForgeRight
+                Gt Construction and Transportation
               </span>
               <span className="text-lg font-semibold">Tools</span>
             </Link>
             <p className="max-w-md text-sm text-background/80">
               We engineer, manufacture, and support high-impact construction tooling platforms. From alloy science to
-              analytics, ForgeRight keeps crews productive in the toughest environments.
+              analytics, Gt Construction and Transportation keeps crews productive in the toughest environments.
             </p>
           </div>
 
@@ -59,8 +59,8 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:engineering@forgeright.tools" className="transition hover:text-background">
-                    engineering@forgeright.tools
+                  <a href="mailto:engineering@gtconstruction.tools" className="transition hover:text-background">
+                    engineering@gtconstruction.tools
                   </a>
                 </li>
               </ul>
@@ -80,7 +80,7 @@ export function Footer() {
         </div>
 
         <div className="mt-16 border-t border-background/20 pt-6 text-center text-xs text-background/70">
-          <p>&copy; 2025 ForgeRight Tools. All rights reserved.</p>
+          <p>&copy; 2025 Gt Construction and Transportation. All rights reserved.</p>
         </div>
       </div>
     </footer>

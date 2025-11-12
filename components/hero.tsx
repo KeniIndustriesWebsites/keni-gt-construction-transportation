@@ -23,7 +23,7 @@ export function Hero() {
               Precision tools engineered for tougher builds
             </h1>
             <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              ForgeRight Tools designs, manufactures, and monitors heavy-duty equipment that empowers field teams to
+              Gt Construction and Transportation designs, manufactures, and monitors heavy-duty equipment that empowers field teams to
               build faster, safer, and smarter. From demolition systems to finishing tools, every platform is tuned for
               relentless uptime.
             </p>

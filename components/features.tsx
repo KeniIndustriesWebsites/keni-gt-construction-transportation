@@ -19,7 +19,7 @@ const features = [
   {
     icon: LineChart,
     title: "Data-driven uptime",
-    description: "Onboard sensors feed into ForgeRight Pulse to forecast maintenance windows and prevent downtime.",
+  description: "Onboard sensors feed into Gt Construction and Transportation Pulse to forecast maintenance windows and prevent downtime.",
   },
 ]
 
@@ -28,7 +28,7 @@ export function Features() {
     <section className="bg-background px-4 py-20 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto mb-16 max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.4em] text-primary">Why ForgeRight</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.4em] text-primary">Why Gt Construction and Transportation</p>
           <h2 className="mt-4 text-balance text-4xl font-bold text-foreground sm:text-5xl">Built for crews who cannot stop</h2>
         </div>
 

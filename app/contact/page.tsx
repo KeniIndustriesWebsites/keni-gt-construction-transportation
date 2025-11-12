@@ -23,7 +23,7 @@ export default function Contact() {
               {/* Contact Information */}
               <div className="space-y-8">
                 <div>
-                  <h2 className="mb-12 text-3xl font-bold text-foreground">Talk to ForgeRight</h2>
+                  <h2 className="mb-12 text-3xl font-bold text-foreground">Talk to Gt Construction and Transportation</h2>
                 </div>
 
                 <div className="flex gap-4">
@@ -63,8 +63,8 @@ export default function Contact() {
                   <Mail className="mt-1 h-6 w-6 shrink-0 text-primary" />
                   <div>
                     <h3 className="text-lg font-semibold text-foreground">Email</h3>
-                    <a href="mailto:engineering@forgeright.tools" className="mt-2 inline-block text-sm text-muted-foreground transition hover:text-primary">
-                      engineering@forgeright.tools
+                    <a href="mailto:engineering@gtconstruction.tools" className="mt-2 inline-block text-sm text-muted-foreground transition hover:text-primary">
+                      engineering@gtconstruction.tools
                     </a>
                   </div>
                 </div>

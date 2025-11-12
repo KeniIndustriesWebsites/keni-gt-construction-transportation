@@ -13,7 +13,7 @@ export function TestimonialsCarousel() {
       name: "Ananya Rao",
       company: "SkyRise Developers",
       role: "Procurement Director",
-      text: "ForgeRight's torque platforms cut our core drilling time by 33%. The telemetry feed means zero surprise downtime on high-rise pours.",
+  text: "Gt Construction and Transportation's torque platforms cut our core drilling time by 33%. The telemetry feed means zero surprise downtime on high-rise pours.",
       rating: 5,
     },
     {
@@ -41,7 +41,7 @@ export function TestimonialsCarousel() {
       name: "Sofia Martins",
       company: "Constructiva SA",
       role: "Regional Director",
-      text: "From coatings to training, every touchpoint feels engineered. We trust ForgeRight whenever the stakes are highest.",
+  text: "From coatings to training, every touchpoint feels engineered. We trust Gt Construction and Transportation whenever the stakes are highest.",
       rating: 5,
     },
   ]
@@ -74,7 +74,7 @@ export function TestimonialsCarousel() {
         <div className="mb-16 text-center">
           <h2 className="text-balance text-4xl font-bold text-foreground sm:text-5xl">Feedback from the field</h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Global builders rely on ForgeRight platforms to keep their crews producing without compromise.
+            Global builders rely on Gt Construction and Transportation platforms to keep their crews producing without compromise.
           </p>
         </div>
 

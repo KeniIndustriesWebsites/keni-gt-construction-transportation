@@ -56,7 +56,7 @@ export function StatsSection() {
       icon: Globe2,
       value: 42,
       suffix: "+",
-      label: "Countries with ForgeRight distribution",
+  label: "Countries with Gt Construction and Transportation distribution",
     },
   ]
 
