@@ -447,7 +447,7 @@ export default function Products() {
                     <img
                       src={product.image}
                       alt={product.title}
-                      className="mb-4 h-80 w-full object-cover rounded-lg shadow"
+                      className="mb-4 h-80 w-full object-fill rounded-lg shadow"
                     />
                   )}
                   <div className="mb-4 flex items-start justify-between">
