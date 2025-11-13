@@ -352,17 +352,6 @@ export default function Products() {
 
   // --- New Additions ---
   {
-    title: "EcoMix Concrete Mixer Pro",
-    category: "Mixing Equipment",
-    description: "High-efficiency electric concrete mixer with adjustable drum speed and self-cleaning mode.",
-    year: "2025",
-    location: "Global",
-    scale: "Capacity: 160 L",
-    status: "In production",
-    details: "Foldable frame for easy transport, heavy-duty steel drum.",
-    image: "https://www.ecomix.in/wp-content/uploads/2025/03/Group-1000007122.png",
-  },
-  {
     title: "BladeRunner Angle Grinder 9000",
     category: "Grinding & Polishing",
     description: "Compact angle grinder with anti-kickback technology and auto-stop carbon brushes.",
